@@ -28,6 +28,8 @@ function isAdvice(text: string): boolean {
   if (!/coworker/i.test(text)) return false;
   // Advice, not a slogan: it names one thing to do today.
   if (!/write/i.test(text)) return false;
+  // Warm, not a warning label: no exclamation marks.
+  if (/!/.test(text)) return false;
   return true;
 }
 
